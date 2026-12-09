@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 "Follow the Sun to Virtualize LEO Network for Space Data Centers" has been accepted by NSDI 2027 
 - *2026.09*: 🎉 "Rethinking LEO Networks for Users in Orbit" has been accepted by HotNets 2026
 - *2025.12*: 🎉 "CrowdLink: Unlocking Idle LEO Network Capacity with User Terminals" has been accepted by NINeS 2026 
 - *2025.12*: 🎉 "The Invisible Hand: Regaining Control of Service Quality from Outsourced Satellite Networks" has been accepted by INFOCOM 2026 

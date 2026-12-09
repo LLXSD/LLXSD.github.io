@@ -2,7 +2,9 @@
 # 📝 Publications 
 
 ## 🛰️ Satellite Network 
-- ``HotNets 2026`` [Rethinking LEO Networks for Users in Orbit](https://conferences.sigcomm.org/hotnets/2026/program.html), Jiabo Yang*, **<u>Lixin Liu*</u>**, Yuanjie Li, Hewu Li, Qian Wu, Zeqi Lai, Jun Liu.
+- ``NSDI 2027`` [Follow the Sun to Virtualize LEO Network for Space Data Centers](https://www.usenix.org/conference/nsdi27), Jiabo Yang*, **<u>Lixin Liu*</u>**, Jinyao Zhang, Bijia You, Yixuan Li, Jingyi Lan, Hewu Li, Qian Wu, Zeqi Lai, Jun Liu, Yuanjie Li.
+
+- ``HotNets 2026`` [Rethinking LEO Networks for Users in Orbit](https://djapg7v42ea9q.cloudfront.net/pdf/hotnets26-final10.pdf), Jiabo Yang*, **<u>Lixin Liu*</u>**, Yuanjie Li, Hewu Li, Qian Wu, Zeqi Lai, Jun Liu.
 
 - ``NINeS 2026`` [CrowdLink: Unlocking Idle LEO Network Capacity with User Terminals](https://nines-conference.org/), **<u>Lixin Liu</u>**, Jinyao Zhang, Bijia You, Yimei Chen, Jiabo Yang, Yuanjie Li, Hewu Li, Qian Wu, Zeqi Lai, Jun Liu. 
   
