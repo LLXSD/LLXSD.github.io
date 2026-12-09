@@ -6,5 +6,5 @@
 
 # 🏷 Services
 
-- MobiCom 2024 Artifacts Evaluation
-- ToN's reviewer
+- Artifact Evaluation Committee: ACM MobiCom 2024
+- Journal Reviewer: IEEE/ACM ToN, IEEE TMC
